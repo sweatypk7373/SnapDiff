@@ -1,0 +1,1 @@
+#[test]fn fnv1a_known_vector(){let mut h=0xcbf29ce484222325u64;for b in b"hello"{h^=*b as u64;h=h.wrapping_mul(0x100000001b3)}assert_eq!(h,0xa430d84680aabd0b);}
