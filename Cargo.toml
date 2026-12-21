@@ -1,0 +1,6 @@
+[package]
+name = "snapdiff"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic directory snapshot and comparison utility"
+license = "MIT"
